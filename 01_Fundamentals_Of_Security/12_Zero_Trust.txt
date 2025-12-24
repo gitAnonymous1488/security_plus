@@ -1,0 +1,210 @@
+Zero Trust:
+In this lesson,
+we're gonna cover the concept of Zero Trust.
+Now in our current digital age,
+we are constantly being bombarded with digital threats
+that are more sophisticated than ever,
+and this is continually putting
+our traditional cybersecurity strategies to the test.
+Traditional cybersecurity strategies have always focused
+on using a strong perimeter defense,
+much like an old castle has strong walls
+and a moat around it
+to keep threat actors out of that castle.
+Now the problem is that these old school strategies,
+while they were effective in the past,
+are no match for modern networks.
+After all, castles were the pinnacle of security
+about 1,000 years ago,
+but these days I could simply fly a drone
+or a helicopter over that moat,
+and the castle walls are not gonna be able to stop me
+from attacking the people
+who think they're safe inside those castle walls.
+Well, this is exactly how most computer networks
+were secured over the past few decades.
+Cybersecurity experts will configure these networks
+with strong external defenses
+by using things like firewalls,
+intrusion protection systems, and other perimeter defenses.
+But these days, many of our network devices
+are pretty deperimeterized.
+Now instead, we have to protect our systems and the data
+using multiple levels of encryption, secure protocols,
+data level authentication,
+and other host-based protection mechanisms.
+From an operational perspective,
+people love this deperimeterization
+because it allows us to reduce our costs,
+conduct business to business transactions
+from anywhere in the world
+and become an increasingly more agile organization.
+The move to the cloud when combined
+with the rise of work from home,
+has also rapidly increased our ability
+to conduct secure operations
+within this type of deperimeterization architecture.
+Now, deperimeterization has occurred
+due to the migration into the cloud,
+the increase in remote work,
+people embracing mobile technologies
+along with rapid adoption and use of wireless networks,
+as well as a larger movement
+towards outsourcing and contracting.
+But this is a deperimeterization movement
+that does introduce a lot of risk
+to our organizations as well, if we're not careful.
+So to protect these deperimeterized networks,
+we can't rely simply on boundary
+or perimeter defenses anymore.
+And instead, we need to implement a best practice
+known as Zero Trust to ensure the security
+of our corporate networks and our corporate data.
+In our traditional networks,
+we used to believe that our networks
+and our users were trusted
+because we gave them access to our data.
+But under a Zero Trust model, that is simply not the case.
+And this is considered a really good thing
+in terms of modern security.
+You may have heard the saying, "Trust but verify,"
+which was made famous
+by President Ronald Reagan back in the 1980s.
+But we as cybersecurity professionals
+like to take this a step further
+when we implement Zero Trust,
+and instead we quote our favorite mantra,
+which is "Trust nothing and verify everything."
+And that really does sum up the entire architecture concept
+behind a Zero Trust system.
+With Zero Trust,
+we have to demand verification for every device,
+every user, and every transaction within the network,
+regardless of its origin.
+This means that whether a user
+is attempting to access a system
+from within the organization's physical office,
+or they're trying to connect remotely,
+their identity and permissions are always gonna be verified.
+This methodology will address
+the changing nature of work
+and digital landscapes while acknowledging
+that the threats can emerge
+from both inside or outside of your organizational network.
+Now, to create a Zero Trust architecture,
+we need to use two different planes.
+The control plane and the data plane.
+The control plane lays out the policies and procedures,
+and the data plane is gonna ensure
+that these policies are properly executed.
+The control plane refers to the overarching framework
+and set of components responsible for defining, managing,
+and enforcing the policies that are related to the user
+and system access within an organization.
+It provides a centralized way to dictate and control how,
+when, and where access is going to be granted
+to ensure that only authenticate
+and authorized entities can access specific resources.
+The control plane typically encompasses
+several key elements, including adaptive identity,
+threat scope reduction, policy-driven access control,
+and secured zones.
+First, we have adaptive identity.
+In Zero Trust, we assume that static one-time verifications
+are no longer sufficient,
+so we have to use adaptive identities
+that rely on real-time validation
+that takes into account
+the user's behavior, device, location, and more.
+By continuously addressing these variables,
+our user identities are constantly adjusting
+and adapting to the environment
+in order to grant or restrict access as necessary.
+Second, we have threat scope reduction.
+In Zero Trust, we wanna limit the users' access
+to only what they need for their work tasks
+because this drastically reduces
+the network's potential attack surface.
+This approach is focused on minimizing the blast radius
+that could occur in the event of a breach,
+and it ensures that the compromised credentials
+will not allow attackers to have unimpeded access
+throughout your entire system or network.
+Third, we have policy-driven access control.
+Now, the policy-driven access control
+is gonna entail developing, managing,
+and enforcing user access policies
+based on their roles and responsibilities.
+By defining clear policies,
+organizations ensure that users
+can only access data pertinent to their role
+in order to reduce the potential
+for a successful data breach against your organization.
+Fourth, we have secured zones.
+Now, secured zones are isolated environments
+within a network that are designed to house sensitive data.
+Only users with the appropriate permissions
+can access these zones
+to ensure a further layer of protection.
+The control plane will use a policy engine
+and a policy administrator to make decisions about access.
+Once the subject's identity is verified,
+the policy engine cross-references the access request
+with its predefined policies.
+Think about the policy engine
+like a rule book that's gonna be determining
+whether the request aligns with the subject's permissions.
+The policy administrator is used to establish
+and manage the access policies.
+This is where the entity that dictates
+who gets access to what
+and ensures that the policies
+are aligning with the organization's security protocols
+and business objectives.
+The data plane consists of the subject or system
+and the policy enforcement point.
+First, we have the subject or system.
+The subject or system is gonna refer to the individual
+or entity that's attempting to gain access.
+This could be an employee, a workstation,
+or even a software application.
+The primary objective
+is to verify the authenticity of the subject or system
+before granting an access to your sensitive data or systems.
+Then we have the policy enforcement point.
+The policy enforcement point
+is the final step inside of this process.
+This is where the decision to grant or deny access
+is actually being done and executed.
+Based on the verification from the subject or system
+and the policy engine's determination,
+the policy enforcement point
+is then gonna allow or restrict access
+to effectively act as a gatekeeper
+to the sensitive areas of your networks or systems.
+So remember, Zero Trust is a cybersecurity approach
+that assumes no user or system is to be trusted by default
+and requires continuous verification for access
+to your organizational resources
+regardless of the location or origin of the network request.
+Zero Trust is more than just a security trend, though,
+it really is an acknowledgement
+from the cybersecurity community at large
+that we are facing an ever-evolving digital landscape
+where threats can come from outside
+or inside of your networks.
+While traditional perimeter-based defenses
+still hold some value and should be used,
+they're increasingly insufficient
+if they're used solely by themself
+to protect the perimeter of your network.
+So as we navigate an age of remote work, cloud computing,
+and an ever increasing array of devices,
+Zero Trust principles offer us a roadmap
+to more robust and adaptable security postures.
+By integrating the strategies of control and data planes,
+organizations can proactively defend against threats
+by recognizing that trust is a commodity
+that must be earned, verified,
+and continuously reassessed
+at every enforcement point within your network.
