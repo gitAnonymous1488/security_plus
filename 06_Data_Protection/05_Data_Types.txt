@@ -1,0 +1,108 @@
+Data types.
+In the digital age, data is the lifeblood of organizations.
+It drives decision making, fuels innovation,
+and provides insights into business operations.
+However, not all data is created equal.
+Different types of data
+require varying levels of protection
+and are subject to different regulations.
+In this lesson, we're going to explore several data types,
+including regulated data such as PII and PHI,
+trade secrets, intellectual property,
+legal information, financial information,
+and human-readable versus non-human readable data.
+First, regulated data.
+Regulated data is information that is controlled by laws,
+regulations, or industry standards.
+This includes data
+such as personal identification information,
+health records, and credit card information.
+Organizations that handle regulated data
+must comply with specific security and privacy requirements
+such as the General Data Protection Regulation
+in the European Union,
+or the Health Insurance Portability and Accountability Act,
+HIPAA in the United States.
+Now, PII refers to any information
+that can be used to identify an individual.
+Examples include names,
+social security numbers, and addresses.
+PII is often targeted by cyber criminals
+and its protection is mandated by several privacy laws.
+PHI on the other hand is any information
+about health status, provision of healthcare,
+or payment for healthcare
+that can be linked to a specific individual.
+This includes any part of a patient's medical record
+or payment history.
+PHI is protected under the Health Insurance Portability
+and Accountability Act or HIPAA in the United States.
+Next up, trade secrets.
+Trade secrets are a type
+of confidential business information
+that provides a company with a competitive edge.
+This can include manufacturing processes,
+marketing strategies, proprietary software,
+and customer lists.
+Trade secrets are protected by law,
+and unauthorized disclosure
+can result in severe legal penalties.
+For example, here at Dion Training,
+we have a specific way that we make our courses.
+It is the reason why our courses are so popular
+and so many students around the world swear by them.
+That is considered our trade secret.
+Next up, intellectual property.
+Intellectual property or IP
+refers to the creations of the mind,
+such as inventions, literary and artistic works,
+designs, and symbols.
+This data is protected by laws like patents,
+copyrights, and trademarks
+to encourage innovation and creativity.
+Unauthorized use of intellectual property
+can lead to legal action.
+Going back to the Dion Trading example,
+any of our courses here is considered IP.
+You cannot just download the videos
+and post them on your website as your own.
+Next up, legal information includes any data
+related to legal proceedings, contracts,
+or regulatory compliance.
+This data type is sensitive
+and requires high levels of protection
+to maintain client confidentiality
+and comply with legal professional privilege.
+Next on the list is financial information.
+Financial information includes data
+related to organization's financial transactions,
+such as sales records, invoices,
+tax documents, and bank statements.
+This data is often targeted by cyber criminals
+for fraud or identity theft purposes.
+Therefore, it is crucial to protect financial information
+with robust security measures.
+Financial information is usually subject to regulations
+like the PCI DSS
+which is the Payment Card Industry Data Security Standard.
+Finally, human and non-human readable data.
+Human-readable data is the information
+that can be understood directly by humans
+without the need for a machine or software.
+Examples include text documents and spreadsheets.
+On the other hand, non-human readable data
+is information that requires a machine
+or a software to interpret.
+This includes binary code or machine language.
+While non-human readable data
+can be more challenging to interpret and manipulate,
+it still needs to be protected
+as it can contain sensitive information.
+In conclusion, understanding the different types of data
+and their associated security requirements
+is crucial for any organization.
+By classifying data correctly
+and applying appropriate security measures,
+organizations can protect their valuable data assets,
+comply with regulations, and maintain the reputation
+and trust with customers and partners.

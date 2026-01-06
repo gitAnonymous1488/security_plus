@@ -1,0 +1,92 @@
+In this section of the course
+we're going to go over data protection.
+Now, data protection is a critical aspect
+of information security,
+and it's the process of safeguarding
+important information from corruption,
+compromise, or loss.
+Data protection really does include a broad range
+of practices, technologies, strategies, and concepts
+that are designed to ensure the confidentiality, integrity,
+and availability of your data.
+Now, as the world becomes increasingly digital,
+the importance of data protection has skyrocketed
+and has become a central concern
+for individuals, businesses, and governments alike.
+In this section of the course,
+we're going to be diving into the details
+of data protection to explore its significance,
+the challenges it presents,
+and the strategies employed to maintain the security
+of our most valuable digital assets.
+So as we go through this section of the course,
+we're going to be going over a lot of different objectives,
+including ones from Domain 1, Domain 3,
+Domain 4, and Domain 5,
+which includes objective 1.4, 3.3, 4.2, 4.4, and 5.1.
+Now, objective 1.4 states that you must be able to explain
+the importance of using
+appropriate cryptographic solutions.
+Objective 3.3 states that you must be able to compare
+and contrast concepts and strategies to protect data.
+Objective 4.2 states that you must be able to explain
+the security implications of proper hardware,
+software, and data asset management.
+Objective, 4.4 states that you must be able to explain
+security alerting and monitoring concepts and tools.
+And objective 5.1 states that you must be able to summarize
+elements of effective security governance.
+So, as we move through this section
+we'll start off by going over
+the different data classifications
+that you need to know about,
+including sensitive data, confidential data, public data,
+restricted data, private data, and critical data.
+After that, we'll discuss data ownership
+and the different roles that exist to make sure
+data is well protected and maintained
+throughout its lifetime.
+And some of these roles are things like the data owner,
+the data controller, the data processor,
+the data custodian, and the data steward.
+Then we'll talk about data states.
+And these data states include data at rest,
+data in transit, data in use, and how we can protect data
+in each of those states using methods like disc encryption
+and communication tunneling.
+Next up, we'll discuss some different data types,
+including regulated data, trade secrets,
+intellectual property, legal information,
+financial information, and human
+and non-human readable data.
+Then we're going to be going over data sovereignty,
+and data sovereignty refers to a concept
+where information is subject to the laws
+and governance structures within the nation
+where it's collected.
+This means that data collected in a particular country
+must follow the laws of that country,
+including how it's managed, stored, and processed.
+After that, we're going to discuss securing data
+and the different methods that can be used
+to make sure your data is protected
+including geographic restrictions,
+encryption, hashing, masking,
+tokenization, ossification, segmentation
+and permission restriction.
+Next step, we'll be covering data loss prevention.
+Now, data loss prevention or DLP
+is a strategy for ensuring
+the sensitive or critical information
+doesn't leave your organization
+either intentionally or unintentionally.
+This is achieved through various tools and processes
+that are designed to detect
+potential data breaches or exfiltration techniques.
+Finally, we'll take a short quiz
+to see what you learned during this section of the course
+and review each of those quiz questions fully
+to ensure you can explain why each answer was right.
+So, if you're ready,
+let's hop on in to data protection
+in this section of the course.

@@ -1,0 +1,113 @@
+In this section of the course,
+we're going to discuss Threat Actors.
+Now, before we get into the nitty gritty of Threat Actors,
+their motivations and how to better understand them,
+we need to know exactly what is a Threat Actor.
+Now, a Threat Actor is an individual
+or entity that's responsible for incidents
+that impact security and data protection.
+These actors, which can range from lone hackers
+to Organized Crime Groups or even Nation-state entities,
+will initiate attacks to steal, alter, or destroy your data.
+Understanding Threat Actors
+and their motivations is a crucial part
+of developing effective cybersecurity strategies.
+Now, a Threat Actor can be anything,
+from the neighborhood kid,
+who's trying to crack your wifi password
+to enjoy some free internet,
+all the way up to government funded organizations
+that are seeking to cause chaos and disruption
+amongst their enemies.
+Now, in this section,
+we're going to be focused on Domain-1 and Domain-2
+and specifically looking at Objectives 1.2, 2.1 and 2.2.
+Objective 1.2 states that you must be able to
+summarize fundamental security concepts.
+Objective 2.1 states that you must be able to compare
+and contrast common Threat Actors and motivations.
+And Objective 2.2 states that you must be able to explain
+common threat vectors and attack surfaces.
+So as we kick off this section,
+we're going to be discussing different motivations
+of our different types of Threat Actors.
+Threat Actor motivations are the reasons why Threat Actors
+do what they do.
+And these include things like Data Exfiltration,
+Blackmail, Espionage, Service Disruption, Financial Gain,
+Philosophical or Political Beliefs, Ethical Reasons,
+Revenge, Disruption or Chaos and War.
+Then we're going to cover the different attributes
+of Threat Actors.
+Threat Actor Attributes refer
+to the specific characteristics or properties
+that define and differentiate our various Threat Actors
+from one another.
+These include Internal versus External Threat Actors,
+the differences in their resourcing and funding levels,
+and the level of sophistication
+and capability of these different Threat Actors.
+Next, we're going to go over all the different types
+of Threat Actors that you need to know for the exam,
+by spending an entire lesson on each one,
+including Unskilled Attackers, Hacktivists, Organized Crime,
+Nation-state Actors, and Insider Threats.
+Unskilled Attackers are individuals
+with limited technical experience
+who use readily available tools like downloaded scripts,
+or exploits to carry out their attacks.
+Hacktivists are cyber attackers who carry out
+their activities that are driven
+by political, social, or environmental ideologies,
+who often want to draw attention to a specific cause.
+Organized Crime refers to well-structured groups
+that execute cyber attacks for financial gain,
+usually through methods like ransomware,
+identity theft, or credit card fraud.
+Nation-state Actors are highly skilled attackers
+that are sponsored by governments
+that carry out cyber espionage, sabotage,
+or cyber warfare against other Nation-states
+or specific targets in a variety of industries.
+Insider Threats refer to security threats
+that originate from within the organization,
+and they're often going to occur
+because an employee is seeking revenge against the company.
+Or you have an organization that simply
+has some careless staff members,
+who might misuse their trusted access
+to their organization's systems and data.
+After we've covered all the different types
+of Threat Actors, we're going to move into the world
+of Shadow IT, which refers
+to Information Technology Systems, devices, software,
+applications and services that are managed and utilized
+without explicit organizational approval
+and can pose a security risk to your organization.
+Next, we'll explore the different types
+of Threat Vectors and Attack Surfaces,
+including Message-based, Image-based,
+File-based, Voice Calls, Removal Devices
+and the Use of Unsecured Networks.
+Then we'll discuss a really interesting topic
+on how we can begin to outsmart these Threat Actors
+through the use of deception and disruption technologies,
+like Honeypots, Honeynets, Honeyfiles, and Honeytokens.
+Honeypots are decoy systems or servers designed
+to attract and deceive potential attackers,
+simulating real world IT assets to study their techniques.
+Honeynets expand on this concept,
+by creating an entire network of decoy systems
+to observe complex multi-stage attacks.
+Honeyfiles are decoy files placed within systems
+to detect unauthorized access or data breaches.
+And Honeytokens are going to be fake pieces of data,
+like fabricated user credentials
+that are inserted into a database or system
+to alert administrators whenever they're accessed or used.
+Finally, we're going to take a short quiz
+to see what you learned during this section of the course
+and review each of those quiz questions fully,
+to ensure you can explain why each answer was right.
+So if you're ready, let's hop into our coverage
+of Threat Actors in this section of the course.
